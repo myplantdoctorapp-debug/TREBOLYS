@@ -1,91 +1,193 @@
-🍀 TREBOLYS
+🌱 TREBOLYS
 
 La naturaleza, la tecnología y las personas conectadas.
 
-TREBOLYS es una plataforma digital dedicada al mundo de las plantas, los jardines, los huertos y la agricultura.
+TREBOLYS es una plataforma digital dedicada al mundo de las plantas, jardines, huertos, agricultura y naturaleza.
 
-Nuestro objetivo es ayudar a cualquier persona a cultivar, cuidar, aprender y compartir conocimientos sobre la naturaleza.
+Nuestro objetivo es ayudar a cualquier persona a cultivar, cuidar, aprender y compartir conocimientos mediante tecnología e inteligencia artificial.
+
+Queremos crear un espacio donde aficionados, jardineros, agricultores y amantes de la naturaleza encuentren herramientas, información y una comunidad con la que compartir experiencias.
+
+---
 
 🌿 SECCIONES PRINCIPALES
 
-1. Doctor de Plantas
+1. DOCTOR DE PLANTAS
+
+Un asistente inteligente para identificar y cuidar cualquier tipo de planta.
 
 - Identificación de plantas mediante fotografías.
 - Diagnóstico de enfermedades y plagas.
+- Detección de posibles problemas.
 - Recomendaciones de tratamientos.
 - Consejos de recuperación y mantenimiento.
-- Historial personal de plantas.
+- Necesidades de luz, agua, temperatura y nutrientes.
+- Historial y seguimiento de plantas personales.
 
-2. Cultiva
+2. CULTIVA
 
-- Diseño de huertos urbanos y rurales.
-- Calendarios de siembra.
+Todo lo necesario para crear y mantener huertos urbanos y rurales.
+
+- Diseño y distribución de huertos.
+- Huertos urbanos y en terrenos.
+- Siembras, semillas y cosechas.
 - Cultivo de frutas y hortalizas.
-- Árboles y arbustos.
-- Técnicas de cultivo y poda.
+- Árboles frutales.
+- Tipos de suelos, tierras y sustratos.
+- Abonos, fertilizantes y compostaje.
+- Riego y sistemas de irrigación.
+- Calendario agrícola.
+- Meteorología y recomendaciones según la temporada.
 
-3. Jardines
+3. JARDINES Y PODAS
+
+Información y herramientas para diseñar y mantener jardines y espacios verdes.
 
 - Diseño de jardines.
-- Plantas ornamentales.
-- Césped y zonas verdes.
-- Mantenimiento y cuidados.
+- Árboles y arbustos ornamentales.
+- Técnicas de poda.
+- Poda de árboles frutales.
+- Mantenimiento de setos y jardines.
+- Plantaciones y trasplantes.
+- Calendarios de poda y mantenimiento.
 
-4. Trucos y Tratamientos
+4. TRUCOS Y CONSEJOS
 
-- Remedios y soluciones prácticas.
-- Poda de árboles y arbustos.
-- Prevención de plagas.
-- Tratamientos y cuidados estacionales.
+Un espacio dedicado a soluciones prácticas para el día a día.
 
-5. Salud Natural
+- Trucos para cuidar plantas.
+- Soluciones a problemas habituales.
+- Técnicas de jardinería.
+- Consejos para mejorar cultivos.
+- Prevención de enfermedades.
+- Soluciones caseras seguras.
+- Consejos prácticos para jardines y huertos.
 
-- Plantas medicinales.
-- Propiedades tradicionales.
-- Usos y precauciones.
-- Información sobre bienestar natural.
+5. MAQUINARIA Y HERRAMIENTAS
 
-6. Comunidad TREBOLYS
+Información, comparativas y consejos sobre maquinaria agrícola y de jardinería.
 
-- Publicaciones y vídeos.
-- Clubes de aficionados.
+- Tractores y motocultores.
+- Desbrozadoras.
+- Cortacéspedes.
+- Motosierras.
+- Podadoras.
+- Sistemas de riego.
+- Herramientas manuales.
+- Comparativas y recomendaciones.
+- Mantenimiento y reparaciones básicas.
+- Seguridad en el uso de maquinaria.
+
+6. HERBORISTERÍA
+
+Conocimiento sobre plantas medicinales, aromáticas y silvestres.
+
+- Identificación de plantas medicinales.
+- Plantas aromáticas.
+- Plantas silvestres.
+- Usos tradicionales.
+- Infusiones y preparados.
+- Recolección y conservación.
+- Precauciones, toxicidad y contraindicaciones.
+
+7. MUNDO RURAL Y ANIMALES
+
+Un espacio dedicado a los animales de granja y la vida rural.
+
+- Gallinas y aves de corral.
+- Ovejas y cabras.
+- Conejos y otros animales.
+- Alimentación y cuidados.
+- Instalaciones y alojamiento.
+- Razas y características.
+- Prevención sanitaria y bienestar animal.
+
+8. COMUNIDAD
+
+Una comunidad para compartir conocimientos, experiencias y afición por la naturaleza.
+
+- Publicaciones de fotografías y vídeos.
+- Clubes temáticos.
+- Creación y participación en grupos.
 - Comentarios y conversaciones.
+- Chat entre usuarios.
 - Reacciones mediante tomates 🍅.
-- Intercambio de experiencias.
+- Intercambio de experiencias y conocimientos.
 
-7. Aprende
+---
 
-- Guías prácticas.
-- Tutoriales.
-- Consejos para principiantes.
-- Formación sobre naturaleza y agricultura.
+🌳 FUNCIONES GENERALES DE LA PLATAFORMA
 
-8. Mercado Local
+Mi espacio natural
 
-- Productores locales.
-- Viveros y comercios.
-- Productos relacionados con el cultivo.
-- Conexión entre profesionales y aficionados.
+Cada usuario podrá disponer de un espacio personal donde guardar:
 
-🎯 OBJETIVO
+- Sus plantas.
+- Sus jardines y huertos.
+- Fotografías y evolución.
+- Historial de tratamientos.
+- Calendarios y tareas pendientes.
+- Información personalizada.
 
-Crear una plataforma universal, accesible y gratuita para los usuarios, que conecte naturaleza, tecnología y comunidad.
+Calendario natural
 
-💡 MODELO DE NEGOCIO
+Las tareas agrícolas y de jardinería estarán integradas en las secciones correspondientes.
 
-- Acceso gratuito.
-- Publicidad moderada.
-- Costes mínimos durante las pruebas.
-- Sostenibilidad mediante ingresos publicitarios.
+Permitirá consultar qué sembrar, podar, abonar, plantar y recolectar según el mes, la temporada y la ubicación.
 
-🛠️ DESARROLLO
+Inteligencia artificial
 
-- Proyecto: TREBOLYS
-- Versión: 0.1
-- Idioma inicial: Español
-- Estado: Desarrollo inicial
-- Repositorio: myplantdoctorapp-debug/plant-doctor-
+La inteligencia artificial será una herramienta de ayuda para identificar especies, analizar fotografías y ofrecer recomendaciones.
 
-🌱 NUESTRA FILOSOFÍA
+Las respuestas deberán indicar sus limitaciones y evitar diagnósticos o recomendaciones inseguras.
 
-Conecta · Cultiva · Cuida · Comparte.
+Seguridad y responsabilidad
+
+TREBOLYS ofrecerá información orientativa y educativa.
+
+En especial, las identificaciones de plantas silvestres y otras especies potencialmente tóxicas deberán incluir advertencias de seguridad.
+
+Ninguna identificación automática garantizará la comestibilidad de una especie.
+
+La plataforma no sustituirá el asesoramiento de profesionales ni la verificación por especialistas.
+
+---
+
+🎯 OBJETIVOS DE TREBOLYS
+
+- Acercar el conocimiento de la naturaleza a todo el mundo.
+- Facilitar el cuidado de plantas y cultivos.
+- Incorporar inteligencia artificial útil y accesible.
+- Ayudar a mejorar jardines y huertos.
+- Ofrecer información sobre maquinaria y herramientas.
+- Promover el aprendizaje y el intercambio de conocimientos.
+- Crear una comunidad participativa.
+- Conectar naturaleza, tecnología y mundo rural.
+
+---
+
+🚀 PLAN DE DESARROLLO
+
+El proyecto se desarrollará progresivamente:
+
+FASE 1: Doctor de Plantas, identificación, plagas y tratamientos.
+
+FASE 2: Cultiva, huertos, suelos, fertilizantes y riego.
+
+FASE 3: Jardines, podas, trucos y calendario natural.
+
+FASE 4: Maquinaria y herramientas.
+
+FASE 5: Herboristería y Mundo Rural.
+
+FASE 6: Comunidad, clubes, vídeos y chat.
+
+---
+
+💚 FILOSOFÍA
+
+TREBOLYS quiere convertirse en una plataforma de referencia para todas las personas que disfrutan de la naturaleza.
+
+Un lugar donde aprender, cultivar, cuidar, compartir y descubrir.
+
+TREBOLYS: la naturaleza, la tecnología y las personas conectadas.
