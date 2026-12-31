@@ -1,24 +1,67 @@
-# Plant Doctor 🌱
+RAIZAL 🌱
 
-Plant Doctor is a universal plant care application.
+La naturaleza, la tecnología y las personas conectadas.
 
-## Main features
+RAIZAL es una plataforma digital dedicada al mundo de las plantas, los jardines, los huertos y la agricultura.
 
-- Identify plants using photos.
-- Diagnose plant diseases and pests.
-- Recommend treatments and solutions.
-- Personalized plant care advice.
-- Plant profiles and health history.
-- Gardening tips and pruning guides.
-- Vegetable garden planning.
-- Free access for users.
+Nuestro objetivo es ayudar a cualquier persona a cultivar, cuidar, aprender y compartir conocimientos sobre la naturaleza.
 
-## Future features
+🌿 SECCIONES PRINCIPALES
 
-- Gardening community.
-- User clubs and discussions.
-- Plant videos and photos.
-- Tomato 🍅 reactions.
+1. Doctor de Plantas
 
-## Project
-Plant Doctor - Growing a healthier world.
+- Identificación de plantas mediante fotografías.
+- Diagnóstico de enfermedades y plagas.
+- Recomendaciones de tratamientos.
+- Consejos de recuperación y mantenimiento.
+- Historial personal de plantas.
+
+2. Cultiva
+
+- Diseño de huertos urbanos y rurales.
+- Calendarios de siembra.
+- Cultivo de frutas y hortalizas.
+- Árboles y arbustos.
+- Técnicas de cultivo y poda.
+
+3. Jardines
+
+- Diseño de jardines.
+- Plantas ornamentales.
+- Césped y zonas verdes.
+- Mantenimiento y cuidados.
+
+4. Trucos y tratamientos
+
+- Remedios y soluciones prácticas.
+- Poda de árboles y arbustos.
+- Prevención de plagas.
+- Tratamientos y cuidados estacionales.
+
+5. Comunidad RAIZAL
+
+- Publicaciones y vídeos.
+- Clubes de aficionados.
+- Comentarios y conversaciones.
+- Reacciones mediante tomates 🍅.
+- Intercambio de experiencias.
+
+🎯 OBJETIVO DEL PROYECTO
+
+Crear una plataforma universal, accesible y gratuita para los usuarios.
+
+💡 MODELO DE NEGOCIO
+
+- Acceso gratuito.
+- Publicidad moderada.
+- Costes mínimos durante la fase de pruebas.
+- Proyecto sostenible mediante ingresos publicitarios.
+
+🛠️ DESARROLLO
+
+Proyecto en fase inicial de desarrollo.
+
+Nombre: RAIZAL
+Versión: 0.1
+Idioma inicial: Español
+Repositorio: myplantdoctorapp-debug/plant-doctor-
