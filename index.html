@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173f2b">
+  <title>TREBOLYS | Naturaleza conectada</title>
+  <meta name="description" content="TREBOLYS: plantas, jardines, huertos, agricultura y naturaleza.">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f8f2;
+      color: #263b2d;
+      line-height: 1.6;
+    }
+    header {
+      background: #173f2b;
+      color: white;
+      padding: 18px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .logo { font-size: 27px; font-weight: bold; letter-spacing: 1px; }
+    .logo span { color: #a9d879; }
+    nav { display: flex; gap: 18px; flex-wrap: wrap; }
+    nav a { color: white; text-decoration: none; font-size: 14px; }
+    nav a:hover { color: #b9e58b; }
+    .hero {
+      background: linear-gradient(135deg, #173f2b, #36764b);
+      color: white;
+      text-align: center;
+      padding: 75px 20px;
+    }
+    .hero .plant { font-size: 52px; margin-bottom: 12px; }
+    .hero h1 { font-size: clamp(36px, 7vw, 58px); margin-bottom: 12px; }
+    .hero p { max-width: 650px; margin: auto; font-size: 18px; color: #e4f2df; }
+    .hero a {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 13px 25px;
+      border-radius: 30px;
+      background: #b6df86;
+      color: #173f2b;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .intro { text-align: center; padding: 45px 20px 25px; }
+    .intro h2 { color: #245738; font-size: 29px; margin-bottom: 10px; }
+    .intro p { max-width: 720px; margin: auto; color: #607064; }
+    .sections {
+      padding: 25px 6% 60px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 25px 20px;
+      box-shadow: 0 4px 15px rgba(30, 65, 40, 0.08);
+      border: 1px solid #e6eee3;
+      transition: transform 0.2s;
+    }
+    .card:hover { transform: translateY(-4px); }
+    .card .icon { font-size: 36px; margin-bottom: 10px; }
+    .card h3 { color: #245738; font-size: 19px; margin-bottom: 9px; }
+    .card p { color: #657369; font-size: 14px; margin-bottom: 15px; }
+    .card a {
+      color: #347b4a;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    .personal { background: #e6f0df; text-align: center; padding: 50px 20px; }
+    .personal h2 { color: #245738; margin-bottom: 12px; font-size: 28px; }
+    .personal p { max-width: 650px; margin: auto; color: #526457; }
+    .future { padding: 45px 20px; text-align: center; }
+    .future h2 { color: #245738; margin-bottom: 12px; }
+    .future p { max-width: 650px; margin: auto; color: #657369; }
+    footer {
+      background: #173f2b;
+      color: white;
+      text-align: center;
+      padding: 28px 15px;
+    }
+    footer p { font-size: 14px; color: #d7e8d4; }
+    @media (max-width: 600px) {
+      header { justify-content: center; text-align: center; }
+      nav { justify-content: center; gap: 12px; }
+      .hero { padding: 55px 18px; }
+      .sections { padding-left: 18px; padding-right: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🌱 TREBO<span>LYS</span></div>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#secciones">Explorar</a>
+      <a href="#espacio">Mi espacio</a>
+      <a href="#proyecto">Proyecto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="plant">🌿</div>
+      <h1>TREBOLYS</h1>
+      <p>La naturaleza, la tecnología y las personas conectadas.</p>
+      <a href="#secciones">Descubre TREBOLYS</a>
+    </section>
+
+    <section class="intro" id="secciones">
+      <h2>Un mundo natural por descubrir</h2>
+      <p>Aprende, cultiva, cuida y comparte. Todo lo que necesitas para conectar con las plantas, los jardines, los huertos y el mundo rural.</p>
+    </section>
+
+    <section class="sections">
+      <article class="card">
+        <div class="icon">🩺</div>
+        <h3>Doctor de Plantas</h3>
+        <p>Identifica plantas, descubre posibles enfermedades y aprende a recuperar su salud.</p>
+        <a href="#proyecto">Próximamente →</a>
+      </article>
+      <article class="card">
+        <div class="icon">🥕</div>
+        <h3>Cultiva</h3>
+        <p>Diseña huertos, aprende a sembrar, cuidar cultivos y mejorar tus cosechas.</p>
+        <a href="#proyecto">Próximamente →</a>
+      </article>
+      <article class="card">
+        <div class="icon">🌳</div>
+        <h3>Jardines y Podas</h3>
+        <p>Ideas para jardines, árboles, arbustos, podas y espacios verdes.</p>
+        <a href="#proyecto">Próximamente →</a>
+      </article>
+      <article class="card">
+        <div class="icon">💡</div>
+        <h3>Trucos y Consejos</h3>
+        <p>Soluciones prácticas, consejos y técnicas para cuidar mejor la naturaleza.</p>
+        <a href="#proyecto">Próximamente →</a>
+      </article>
+      <article class="card">
+        <div class="icon">🚜</div>
+        <h3>Maquinaria y Herramientas</h3>
+        <p>Información, comparativas, mantenimiento y consejos de seguridad.</p>
+        <a href="#proyecto">Próximamente →</a>
+      </article>
+      <article class="card">
+        <div class="icon">🌿</div>
+        <h3>Herboristería</h3>
+        <p>Descubre plantas medicinales, aromáticas y silvestres con información responsable.</p>
+        <a href="#proyecto">Próximamente →</a>
+      </article>
+      <article class="card">
+        <div class="icon">🐓</div>
+        <h3>Mundo Rural y Animales</h3>
+        <p>Cuidados, alimentación y bienestar de animales de granja y vida rural.</p>
+        <a href="#proyecto">Próximamente →</a>
+      </article>
+      <article class="card">
+        <div class="icon">🍅</div>
+        <h3>Comunidad</h3>
+        <p>Comparte fotografías, vídeos, experiencias y conocimientos con otras personas.</p>
+        <a href="#proyecto">Próximamente →</a>
+      </article>
+    </section>
+
+    <section class="personal" id="espacio">
+      <h2>🌱 Mi espacio natural</h2>
+      <p>Un espacio personal para guardar tus plantas, jardines, huertos, fotografías, tratamientos, evolución y tareas pendientes.</p>
+    </section>
+
+    <section class="future" id="proyecto">
+      <h2>La naturaleza nos conecta</h2>
+      <p>TREBOLYS nace para acercar el conocimiento, la tecnología y la naturaleza a todo el mundo. Estamos construyendo este proyecto paso a paso.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logo">🌱 TREBO<span>LYS</span></div>
+    <p>La naturaleza, la tecnología y las personas conectadas.</p>
+    <p>© 2026 TREBOLYS</p>
+  </footer>
+</body>
+</html>
