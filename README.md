@@ -1,4 +1,4 @@
-TREBOLYS 🌱
+🍀 TREBOLYS
 
 La naturaleza, la tecnología y las personas conectadas.
 
@@ -31,14 +31,21 @@ Nuestro objetivo es ayudar a cualquier persona a cultivar, cuidar, aprender y co
 - Césped y zonas verdes.
 - Mantenimiento y cuidados.
 
-4. Trucos y tratamientos
+4. Trucos y Tratamientos
 
 - Remedios y soluciones prácticas.
 - Poda de árboles y arbustos.
 - Prevención de plagas.
 - Tratamientos y cuidados estacionales.
 
-5. Comunidad TREBOLYS
+5. Salud Natural
+
+- Plantas medicinales.
+- Propiedades tradicionales.
+- Usos y precauciones.
+- Información sobre bienestar natural.
+
+6. Comunidad TREBOLYS
 
 - Publicaciones y vídeos.
 - Clubes de aficionados.
@@ -46,22 +53,39 @@ Nuestro objetivo es ayudar a cualquier persona a cultivar, cuidar, aprender y co
 - Reacciones mediante tomates 🍅.
 - Intercambio de experiencias.
 
-🎯 OBJETIVO DEL PROYECTO
+7. Aprende
 
-Crear una plataforma universal, accesible y gratuita para los usuarios.
+- Guías prácticas.
+- Tutoriales.
+- Consejos para principiantes.
+- Formación sobre naturaleza y agricultura.
+
+8. Mercado Local
+
+- Productores locales.
+- Viveros y comercios.
+- Productos relacionados con el cultivo.
+- Conexión entre profesionales y aficionados.
+
+🎯 OBJETIVO
+
+Crear una plataforma universal, accesible y gratuita para los usuarios, que conecte naturaleza, tecnología y comunidad.
 
 💡 MODELO DE NEGOCIO
 
 - Acceso gratuito.
 - Publicidad moderada.
-- Costes mínimos durante la fase de pruebas.
-- Proyecto sostenible mediante ingresos publicitarios.
+- Costes mínimos durante las pruebas.
+- Sostenibilidad mediante ingresos publicitarios.
 
 🛠️ DESARROLLO
 
-Proyecto en fase inicial de desarrollo.
+- Proyecto: TREBOLYS
+- Versión: 0.1
+- Idioma inicial: Español
+- Estado: Desarrollo inicial
+- Repositorio: myplantdoctorapp-debug/plant-doctor-
 
-Nombre:TREBOLYS
-Versión: 0.1
-Idioma inicial: Español
-Repositorio: myplantdoctorapp-debug/plant-doctor-
+🌱 NUESTRA FILOSOFÍA
+
+Conecta · Cultiva · Cuida · Comparte.
