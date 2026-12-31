@@ -1,8 +1,8 @@
-RAIZAL 🌱
+TREBOLYS 🌱
 
 La naturaleza, la tecnología y las personas conectadas.
 
-RAIZAL es una plataforma digital dedicada al mundo de las plantas, los jardines, los huertos y la agricultura.
+TREBOLYS es una plataforma digital dedicada al mundo de las plantas, los jardines, los huertos y la agricultura.
 
 Nuestro objetivo es ayudar a cualquier persona a cultivar, cuidar, aprender y compartir conocimientos sobre la naturaleza.
 
@@ -38,7 +38,7 @@ Nuestro objetivo es ayudar a cualquier persona a cultivar, cuidar, aprender y co
 - Prevención de plagas.
 - Tratamientos y cuidados estacionales.
 
-5. Comunidad RAIZAL
+5. Comunidad TREBOLYS
 
 - Publicaciones y vídeos.
 - Clubes de aficionados.
@@ -61,7 +61,7 @@ Crear una plataforma universal, accesible y gratuita para los usuarios.
 
 Proyecto en fase inicial de desarrollo.
 
-Nombre: RAIZAL
+Nombre:TREBOLYS
 Versión: 0.1
 Idioma inicial: Español
 Repositorio: myplantdoctorapp-debug/plant-doctor-
