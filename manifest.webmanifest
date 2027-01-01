@@ -1,0 +1,20 @@
+{
+  "name": "TREBOLYS · Conecta, Cultiva, Cuida y Comparte",
+  "short_name": "TREBOLYS",
+  "description": "Plantas, huertos, jardines y mundo rural conectados.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f7ef",
+  "theme_color": "#174b32",
+  "icons": [
+    {
+      "src": "logo-trebolys.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
