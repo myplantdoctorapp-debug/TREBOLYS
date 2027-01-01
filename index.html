@@ -26,7 +26,7 @@
       flex-wrap: wrap;
       gap: 12px;
     }
-    .logo { font-size: 27px; font-weight: bold; letter-spacing: 1px; }
+    .logo img { display:block; width: min(250px, 62vw); height:auto; border-radius: 8px; }
     .logo span { color: #a9d879; }
     nav { display: flex; gap: 18px; flex-wrap: wrap; }
     nav a { color: white; text-decoration: none; font-size: 14px; }
@@ -37,7 +37,7 @@
       text-align: center;
       padding: 75px 20px;
     }
-    .hero .plant { font-size: 52px; margin-bottom: 12px; }
+    .hero .brand-logo { display:block; width:min(560px, 92%); height:auto; margin:0 auto 18px; border-radius:14px; }
     .hero h1 { font-size: clamp(36px, 7vw, 58px); margin-bottom: 12px; }
     .hero p { max-width: 650px; margin: auto; font-size: 18px; color: #e4f2df; }
     .hero a {
@@ -100,7 +100,7 @@
 </head>
 <body>
   <header>
-    <div class="logo">🌱 TREBO<span>LYS</span></div>
+    <div class="logo"><img src="logo-trebolys.svg" alt="TREBOLYS — Conecta, Cultiva, Cuida y Comparte"></div>
     <nav>
       <a href="#inicio">Inicio</a>
       <a href="#secciones">Explorar</a>
@@ -111,8 +111,7 @@
 
   <main>
     <section class="hero" id="inicio">
-      <div class="plant">🌿</div>
-      <h1>TREBOLYS</h1>
+      <img class="brand-logo" src="logo-trebolys.svg" alt="TREBOLYS — Conecta, Cultiva, Cuida y Comparte">
       <p>La naturaleza, la tecnología y las personas conectadas.</p>
       <a href="#secciones">Descubre TREBOLYS</a>
     </section>
@@ -185,7 +184,7 @@
   </main>
 
   <footer>
-    <div class="logo">🌱 TREBO<span>LYS</span></div>
+    <div class="logo"><img src="logo-trebolys.svg" alt="TREBOLYS — Conecta, Cultiva, Cuida y Comparte"></div>
     <p>La naturaleza, la tecnología y las personas conectadas.</p>
     <p>© 2026 TREBOLYS</p>
   </footer>
