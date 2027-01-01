@@ -1,192 +1,58 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#173f2b">
-  <title>TREBOLYS | Naturaleza conectada</title>
-  <meta name="description" content="TREBOLYS: plantas, jardines, huertos, agricultura y naturaleza.">
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: Arial, sans-serif;
-      background: #f5f8f2;
-      color: #263b2d;
-      line-height: 1.6;
-    }
-    header {
-      background: #173f2b;
-      color: white;
-      padding: 18px 6%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-    .logo img { display:block; width: min(250px, 62vw); height:auto; border-radius: 8px; }
-    .logo span { color: #a9d879; }
-    nav { display: flex; gap: 18px; flex-wrap: wrap; }
-    nav a { color: white; text-decoration: none; font-size: 14px; }
-    nav a:hover { color: #b9e58b; }
-    .hero {
-      background: linear-gradient(135deg, #173f2b, #36764b);
-      color: white;
-      text-align: center;
-      padding: 75px 20px;
-    }
-    .hero .brand-logo { display:block; width:min(560px, 92%); height:auto; margin:0 auto 18px; border-radius:14px; }
-    .hero h1 { font-size: clamp(36px, 7vw, 58px); margin-bottom: 12px; }
-    .hero p { max-width: 650px; margin: auto; font-size: 18px; color: #e4f2df; }
-    .hero a {
-      display: inline-block;
-      margin-top: 25px;
-      padding: 13px 25px;
-      border-radius: 30px;
-      background: #b6df86;
-      color: #173f2b;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    .intro { text-align: center; padding: 45px 20px 25px; }
-    .intro h2 { color: #245738; font-size: 29px; margin-bottom: 10px; }
-    .intro p { max-width: 720px; margin: auto; color: #607064; }
-    .sections {
-      padding: 25px 6% 60px;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-    }
-    .card {
-      background: white;
-      border-radius: 16px;
-      padding: 25px 20px;
-      box-shadow: 0 4px 15px rgba(30, 65, 40, 0.08);
-      border: 1px solid #e6eee3;
-      transition: transform 0.2s;
-    }
-    .card:hover { transform: translateY(-4px); }
-    .card .icon { font-size: 36px; margin-bottom: 10px; }
-    .card h3 { color: #245738; font-size: 19px; margin-bottom: 9px; }
-    .card p { color: #657369; font-size: 14px; margin-bottom: 15px; }
-    .card a {
-      color: #347b4a;
-      text-decoration: none;
-      font-weight: bold;
-      font-size: 14px;
-    }
-    .personal { background: #e6f0df; text-align: center; padding: 50px 20px; }
-    .personal h2 { color: #245738; margin-bottom: 12px; font-size: 28px; }
-    .personal p { max-width: 650px; margin: auto; color: #526457; }
-    .future { padding: 45px 20px; text-align: center; }
-    .future h2 { color: #245738; margin-bottom: 12px; }
-    .future p { max-width: 650px; margin: auto; color: #657369; }
-    footer {
-      background: #173f2b;
-      color: white;
-      text-align: center;
-      padding: 28px 15px;
-    }
-    footer p { font-size: 14px; color: #d7e8d4; }
-    @media (max-width: 600px) {
-      header { justify-content: center; text-align: center; }
-      nav { justify-content: center; gap: 12px; }
-      .hero { padding: 55px 18px; }
-      .sections { padding-left: 18px; padding-right: 18px; }
-    }
-  </style>
-</head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#174b32"><meta name="description" content="TREBOLYS: conecta, cultiva, cuida y comparte. Naturaleza y tecnología en un solo lugar.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="logo-trebolys.svg" type="image/svg+xml">
+<title>TREBOLYS | Naturaleza conectada</title>
+<style>
+:root{--green:#174b32;--green2:#2e7950;--lime:#c8e69a;--cream:#f5f7ef;--ink:#20372a;--muted:#637568;--line:#e2eadf;--white:#fff;--shadow:0 12px 35px #183d2610}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.top{background:var(--green);color:white;position:sticky;top:0;z-index:10;box-shadow:0 4px 18px #102f201c}.navwrap{max-width:1180px;margin:auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand img{width:205px;display:block;background:#fff7e8;border-radius:8px}.nav{display:flex;gap:5px;flex-wrap:wrap}.nav button{border:0;background:transparent;color:#eaf4e9;padding:9px 11px;border-radius:10px;font-size:14px}.nav button.active,.nav button:hover{background:#ffffff20;color:white}.menu{display:none;background:#ffffff20;border:0;color:white;border-radius:9px;padding:8px 12px}
+main{max-width:1180px;margin:auto;padding:24px 20px 60px}.hero{background:linear-gradient(120deg,#174b32,#367b4c);color:white;border-radius:24px;padding:42px;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:20px;overflow:hidden}.eyebrow{color:#d5efb5;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.04;margin:12px 0}.hero p{max-width:620px;color:#e2efe2;font-size:18px}.hero img{width:100%;max-width:360px;justify-self:end;border-radius:20px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.btn{border:0;border-radius:12px;padding:12px 17px;font-weight:750;background:var(--lime);color:#183e29}.btn.secondary{background:#ffffff18;color:white;border:1px solid #ffffff55}.btn.green{background:var(--green);color:white}.btn.light{background:#edf5e8;color:var(--green)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:34px 0 16px}.section-head h2{margin:0;color:var(--green);font-size:26px}.section-head p{margin:4px 0 0;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.tile,.panel,.feature{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}.tile{transition:.18s;cursor:pointer}.tile:hover{transform:translateY(-3px);border-color:#a9c99c}.tile .emoji{font-size:32px}.tile h3{margin:9px 0 5px;color:var(--green)}.tile p{margin:0;color:var(--muted);font-size:14px}.tile .go{display:inline-block;margin-top:12px;color:var(--green2);font-weight:750;font-size:13px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}.stat{background:#e8f1e2;border-radius:16px;padding:16px}.stat strong{display:block;color:var(--green);font-size:25px}.stat span{font-size:13px;color:var(--muted)}.view{display:none}.view.active{display:block}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel h3{margin:0 0 12px;color:var(--green)}.field{display:grid;gap:6px;margin:11px 0}.field label{font-size:13px;font-weight:750;color:#43594a}.field input,.field select,.field textarea{width:100%;border:1px solid #d5e1d2;border-radius:10px;padding:11px;background:#fff;color:var(--ink)}.field textarea{min-height:90px;resize:vertical}.muted{color:var(--muted);font-size:14px}.result{margin-top:14px;padding:14px;background:#eff6e9;border-radius:12px;white-space:pre-line}.items{display:grid;gap:10px}.item{border:1px solid var(--line);border-radius:13px;padding:13px;display:flex;justify-content:space-between;gap:12px;align-items:center}.item strong{color:var(--green)}.item small{display:block;color:var(--muted)}.tag{font-size:11px;background:#e8f2e3;color:#326344;border-radius:20px;padding:4px 8px;white-space:nowrap}.empty{padding:18px;border:1px dashed #cbd9c8;border-radius:12px;color:var(--muted);text-align:center}.feature{display:flex;gap:14px;align-items:flex-start}.feature b{color:var(--green)}.feature .emoji{font-size:28px}.notice{background:#fff5df;border:1px solid #f1dfb8;padding:13px;border-radius:12px;color:#6b5429;font-size:13px;margin-top:12px}.footer{background:var(--green);color:#e5f0e2;padding:25px 20px;text-align:center}.footer img{width:180px;background:#fff7e8;border-radius:8px}.footer p{margin:8px 0 0;font-size:13px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr;padding:30px}.hero img{max-width:260px;justify-self:center}.nav{display:none;position:absolute;top:65px;left:0;right:0;background:var(--green);padding:12px 18px;box-shadow:0 12px 18px #0002}.nav.open{display:grid;grid-template-columns:1fr 1fr}.nav button{text-align:left}.menu{display:block}.two{grid-template-columns:1fr}}
+@media(max-width:520px){main{padding:15px 13px 40px}.navwrap{padding:9px 13px}.brand img{width:165px}.grid{gap:10px}.tile{padding:14px}.tile h3{font-size:16px}.tile p{font-size:13px}.hero{padding:24px 20px;border-radius:18px}.hero p{font-size:16px}.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:21px}.section-head h2{font-size:22px}}
+</style></head>
 <body>
-  <header>
-    <div class="logo"><img src="logo-trebolys.svg" alt="TREBOLYS — Conecta, Cultiva, Cuida y Comparte"></div>
-    <nav>
-      <a href="#inicio">Inicio</a>
-      <a href="#secciones">Explorar</a>
-      <a href="#espacio">Mi espacio</a>
-      <a href="#proyecto">Proyecto</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="inicio">
-      <img class="brand-logo" src="logo-trebolys.svg" alt="TREBOLYS — Conecta, Cultiva, Cuida y Comparte">
-      <p>La naturaleza, la tecnología y las personas conectadas.</p>
-      <a href="#secciones">Descubre TREBOLYS</a>
-    </section>
-
-    <section class="intro" id="secciones">
-      <h2>Un mundo natural por descubrir</h2>
-      <p>Aprende, cultiva, cuida y comparte. Todo lo que necesitas para conectar con las plantas, los jardines, los huertos y el mundo rural.</p>
-    </section>
-
-    <section class="sections">
-      <article class="card">
-        <div class="icon">🩺</div>
-        <h3>Doctor de Plantas</h3>
-        <p>Identifica plantas, descubre posibles enfermedades y aprende a recuperar su salud.</p>
-        <a href="#proyecto">Próximamente →</a>
-      </article>
-      <article class="card">
-        <div class="icon">🥕</div>
-        <h3>Cultiva</h3>
-        <p>Diseña huertos, aprende a sembrar, cuidar cultivos y mejorar tus cosechas.</p>
-        <a href="#proyecto">Próximamente →</a>
-      </article>
-      <article class="card">
-        <div class="icon">🌳</div>
-        <h3>Jardines y Podas</h3>
-        <p>Ideas para jardines, árboles, arbustos, podas y espacios verdes.</p>
-        <a href="#proyecto">Próximamente →</a>
-      </article>
-      <article class="card">
-        <div class="icon">💡</div>
-        <h3>Trucos y Consejos</h3>
-        <p>Soluciones prácticas, consejos y técnicas para cuidar mejor la naturaleza.</p>
-        <a href="#proyecto">Próximamente →</a>
-      </article>
-      <article class="card">
-        <div class="icon">🚜</div>
-        <h3>Maquinaria y Herramientas</h3>
-        <p>Información, comparativas, mantenimiento y consejos de seguridad.</p>
-        <a href="#proyecto">Próximamente →</a>
-      </article>
-      <article class="card">
-        <div class="icon">🌿</div>
-        <h3>Herboristería</h3>
-        <p>Descubre plantas medicinales, aromáticas y silvestres con información responsable.</p>
-        <a href="#proyecto">Próximamente →</a>
-      </article>
-      <article class="card">
-        <div class="icon">🐓</div>
-        <h3>Mundo Rural y Animales</h3>
-        <p>Cuidados, alimentación y bienestar de animales de granja y vida rural.</p>
-        <a href="#proyecto">Próximamente →</a>
-      </article>
-      <article class="card">
-        <div class="icon">🍅</div>
-        <h3>Comunidad</h3>
-        <p>Comparte fotografías, vídeos, experiencias y conocimientos con otras personas.</p>
-        <a href="#proyecto">Próximamente →</a>
-      </article>
-    </section>
-
-    <section class="personal" id="espacio">
-      <h2>🌱 Mi espacio natural</h2>
-      <p>Un espacio personal para guardar tus plantas, jardines, huertos, fotografías, tratamientos, evolución y tareas pendientes.</p>
-    </section>
-
-    <section class="future" id="proyecto">
-      <h2>La naturaleza nos conecta</h2>
-      <p>TREBOLYS nace para acercar el conocimiento, la tecnología y la naturaleza a todo el mundo. Estamos construyendo este proyecto paso a paso.</p>
-    </section>
-  </main>
-
-  <footer>
-    <div class="logo"><img src="logo-trebolys.svg" alt="TREBOLYS — Conecta, Cultiva, Cuida y Comparte"></div>
-    <p>La naturaleza, la tecnología y las personas conectadas.</p>
-    <p>© 2026 TREBOLYS</p>
-  </footer>
-</body>
-</html>
+<header class="top"><div class="navwrap"><a class="brand" href="#" aria-label="TREBOLYS inicio"><img src="logo-trebolys.svg" alt="TREBOLYS"></a><button class="menu" id="menuBtn">☰ Menú</button><nav class="nav" id="nav">
+<button class="active" data-view="inicio">Inicio</button><button data-view="doctor">Doctor de Plantas</button><button data-view="cultiva">Cultiva</button><button data-view="jardines">Jardines y Podas</button><button data-view="consejos">Trucos y Consejos</button><button data-view="maquinaria">Maquinaria</button><button data-view="herboristeria">Herboristería</button><button data-view="rural">Mundo Rural</button><button data-view="comunidad">Comunidad</button><button data-view="mi-espacio">Mi espacio</button>
+</nav></div></header>
+<main>
+<section class="view active" id="inicio">
+<div class="hero"><div><div class="eyebrow">La naturaleza, conectada</div><h1>Todo empieza con una semilla.</h1><p>Tu espacio para identificar plantas, diseñar huertos, cuidar jardines y compartir lo que sabes. Una plataforma práctica para amantes de la naturaleza y el mundo rural.</p><div class="actions"><button class="btn" data-go="doctor">🩺 Analizar una planta</button><button class="btn secondary" data-go="cultiva">🥕 Diseñar mi huerto</button></div></div><img src="logo-trebolys.svg" alt="Conecta, cultiva, cuida y comparte"></div>
+<div class="section-head"><div><h2>Explora TREBOLYS</h2><p>Ocho áreas para aprender, resolver y compartir.</p></div></div>
+<div class="grid">
+<div class="tile" data-go="doctor"><div class="emoji">🩺</div><h3>Doctor de Plantas</h3><p>Identificación, síntomas, plagas y cuidados.</p><span class="go">Entrar →</span></div>
+<div class="tile" data-go="cultiva"><div class="emoji">🥕</div><h3>Cultiva</h3><p>Planifica tu huerto, siembras y cosechas.</p><span class="go">Entrar →</span></div>
+<div class="tile" data-go="jardines"><div class="emoji">🌳</div><h3>Jardines y Podas</h3><p>Diseño, mantenimiento y poda responsable.</p><span class="go">Entrar →</span></div>
+<div class="tile" data-go="consejos"><div class="emoji">💡</div><h3>Trucos y Consejos</h3><p>Ideas útiles y soluciones sencillas.</p><span class="go">Entrar →</span></div>
+<div class="tile" data-go="maquinaria"><div class="emoji">🚜</div><h3>Maquinaria y Herramientas</h3><p>Uso, mantenimiento y comparativas.</p><span class="go">Entrar →</span></div>
+<div class="tile" data-go="herboristeria"><div class="emoji">🌿</div><h3>Herboristería</h3><p>Plantas aromáticas y usos tradicionales.</p><span class="go">Entrar →</span></div>
+<div class="tile" data-go="rural"><div class="emoji">🐓</div><h3>Mundo Rural y Animales</h3><p>Animales, finca y vida rural.</p><span class="go">Entrar →</span></div>
+<div class="tile" data-go="comunidad"><div class="emoji">🍅</div><h3>Comunidad</h3><p>Publicaciones, clubes y tomates.</p><span class="go">Entrar →</span></div>
+</div>
+<div class="stats"><div class="stat"><strong>8</strong><span>Secciones principales</span></div><div class="stat"><strong>Gratis</strong><span>Sin suscripciones</span></div><div class="stat"><strong>📱</strong><span>Preparada para instalar</span></div></div>
+</section>
+<section class="view" id="doctor"><div class="section-head"><div><h2>🩺 Doctor de Plantas</h2><p>Registra una planta y sus síntomas para preparar su seguimiento.</p></div></div><div class="two"><div class="panel"><h3>Nueva consulta</h3><div class="field"><label>Nombre de la planta</label><input id="plantName" placeholder="Ej. Monstera, tomate, rosal"></div><div class="field"><label>¿Qué le ocurre?</label><select id="plantIssue"><option>Hojas amarillas</option><option>Manchas en las hojas</option><option>Hojas caídas o marchitas</option><option>Plagas o insectos</option><option>No crece</option><option>Pudrición o mal olor</option><option>Quiero identificarla</option><option>Otro síntoma</option></select></div><div class="field"><label>Detalles (riego, luz, cuándo empezó…)</label><textarea id="plantDetails" placeholder="Describe lo que observas."></textarea></div><div class="field"><label>Fotografía (se queda en tu dispositivo en esta demo)</label><input id="plantPhoto" type="file" accept="image/*"></div><button class="btn green" id="savePlant">Guardar consulta</button><div class="notice">Esta versión guarda tus notas en este dispositivo. El diagnóstico automático por fotografía con IA y la identificación avanzada se conectarán en la siguiente fase; no inventamos un diagnóstico sin analizar la imagen.</div></div><div class="panel"><h3>Mis consultas</h3><div id="plantList" class="items"><div class="empty">Todavía no tienes consultas guardadas.</div></div></div></div></section>
+<section class="view" id="cultiva"><div class="section-head"><div><h2>🥕 Diseñador de huertos</h2><p>Calcula una primera propuesta orientativa para tu espacio.</p></div></div><div class="two"><div class="panel"><h3>Configura tu huerto</h3><div class="field"><label>Superficie disponible (m²)</label><input id="area" type="number" min="1" value="20"></div><div class="field"><label>Horas de sol directo</label><select id="sun"><option value="alto">6 o más horas</option><option value="medio">4–6 horas</option><option value="bajo">Menos de 4 horas</option></select></div><div class="field"><label>Tipo de espacio</label><select id="space"><option>Terreno o finca</option><option>Bancales elevados</option><option>Macetas y jardineras</option></select></div><div class="field"><label>Qué quieres cultivar</label><input id="crops" value="Tomates, lechugas, pimientos"></div><button class="btn green" id="planGarden">Crear propuesta</button><div id="gardenResult" class="result">Tu propuesta aparecerá aquí.</div></div><div class="panel"><h3>Planifica por temporadas</h3><div class="feature"><span class="emoji">🌱</span><div><b>Primavera</b><div class="muted">Semilleros, trasplantes y preparación del suelo.</div></div></div><div class="feature" style="margin-top:10px"><span class="emoji">☀️</span><div><b>Verano</b><div class="muted">Riego eficiente, entutorado y control de plagas.</div></div></div><div class="feature" style="margin-top:10px"><span class="emoji">🍂</span><div><b>Otoño</b><div class="muted">Abonos orgánicos, cultivos de temporada y rotaciones.</div></div></div><div class="feature" style="margin-top:10px"><span class="emoji">❄️</span><div><b>Invierno</b><div class="muted">Planificación, poda según especie y protección del suelo.</div></div></div></div></div></section>
+<section class="view" id="jardines"><div class="section-head"><div><h2>🌳 Jardines y Podas</h2><p>Cuida tus espacios verdes con criterio.</p></div></div><div class="grid"><article class="tile"><div class="emoji">🌼</div><h3>Diseño de jardines</h3><p>Distribución por zonas, orientación, sombra y necesidades de agua.</p></article><article class="tile"><div class="emoji">✂️</div><h3>Poda de árboles</h3><p>Formación, limpieza y mantenimiento según especie y época.</p></article><article class="tile"><div class="emoji">🌿</div><h3>Arbustos y setos</h3><p>Floración, rejuvenecimiento y mantenimiento.</p></article><article class="tile"><div class="emoji">💧</div><h3>Riego y suelo</h3><p>Mejora del suelo, acolchado y ahorro de agua.</p></article></div><div class="notice">Antes de podar, identifica la especie y comprueba la época adecuada. Evita podas intensas sin conocer el estado del árbol.</div></section>
+<section class="view" id="consejos"><div class="section-head"><div><h2>💡 Trucos y Consejos</h2><p>Pequeñas acciones que marcan la diferencia.</p></div></div><div class="grid"><article class="tile"><div class="emoji">🪴</div><h3>Riego inteligente</h3><p>Comprueba la humedad del sustrato antes de volver a regar.</p></article><article class="tile"><div class="emoji">🍂</div><h3>Compostaje</h3><p>Transforma restos vegetales adecuados en materia orgánica.</p></article><article class="tile"><div class="emoji">🐞</div><h3>Fauna auxiliar</h3><p>Favorece insectos beneficiosos y la biodiversidad.</p></article><article class="tile"><div class="emoji">🌱</div><h3>Trasplantes</h3><p>Elige recipiente, sustrato y momento según cada planta.</p></article></div></section>
+<section class="view" id="maquinaria"><div class="section-head"><div><h2>🚜 Maquinaria y Herramientas</h2><p>Elige y utiliza tus herramientas con seguridad.</p></div></div><div class="grid"><article class="tile"><div class="emoji">🪚</div><h3>Motosierras</h3><p>Tipos, mantenimiento y equipos de protección.</p></article><article class="tile"><div class="emoji">🌾</div><h3>Desbrozadoras</h3><p>Hilo, disco, mantenimiento y usos.</p></article><article class="tile"><div class="emoji">🚜</div><h3>Tractores y aperos</h3><p>Guías de elección, cuidados y seguridad.</p></article><article class="tile"><div class="emoji">🧰</div><h3>Herramienta manual</h3><p>Herramientas de poda, cultivo y jardín.</p></article></div></section>
+<section class="view" id="herboristeria"><div class="section-head"><div><h2>🌿 Herboristería</h2><p>Conocimiento botánico y usos tradicionales con responsabilidad.</p></div></div><div class="grid"><article class="tile"><div class="emoji">🌼</div><h3>Plantas aromáticas</h3><p>Romero, tomillo, lavanda, menta y cultivo.</p></article><article class="tile"><div class="emoji">🍃</div><h3>Plantas silvestres</h3><p>Identificación y precauciones para evitar confusiones.</p></article><article class="tile"><div class="emoji">🫖</div><h3>Usos tradicionales</h3><p>Información cultural; no sustituye consejo sanitario.</p></article><article class="tile"><div class="emoji">🌱</div><h3>Secado y conservación</h3><p>Recolección responsable, secado y almacenamiento.</p></article></div><div class="notice">No consumas una planta silvestre basándote solo en una fotografía. Algunas especies tóxicas se parecen a plantas comestibles.</div></section>
+<section class="view" id="rural"><div class="section-head"><div><h2>🐓 Mundo Rural y Animales</h2><p>Recursos prácticos para fincas, animales y vida rural.</p></div></div><div class="grid"><article class="tile"><div class="emoji">🐔</div><h3>Aves de corral</h3><p>Alojamiento, alimentación y bienestar.</p></article><article class="tile"><div class="emoji">🐕</div><h3>Animales de compañía</h3><p>Cuidados responsables y convivencia.</p></article><article class="tile"><div class="emoji">🏡</div><h3>La finca</h3><p>Mantenimiento, agua, cierres y organización.</p></article><article class="tile"><div class="emoji">🌳</div><h3>Autoconsumo</h3><p>Pequeñas producciones y aprovechamiento.</p></article></div></section>
+<section class="view" id="comunidad"><div class="section-head"><div><h2>🍅 Comunidad TREBOLYS</h2><p>Un espacio para compartir aprendizajes y proyectos.</p></div></div><div class="two"><div class="panel"><h3>Crear publicación local</h3><div class="field"><label>Tu publicación</label><textarea id="postText" placeholder="¿Qué estás cultivando o qué has descubierto?"></textarea></div><button class="btn green" id="publish">Publicar en esta demo</button><div class="notice">Las publicaciones de esta primera demo se guardan solo en este dispositivo. Los perfiles, clubes, chat y comunidad online requieren servidor y moderación, que añadiremos después.</div></div><div class="panel"><h3>Tablón de la comunidad</h3><div id="postList" class="items"><div class="empty">Todavía no hay publicaciones. ¡Sé el primero!</div></div></div></div><div class="section-head"><div><h2>Clubes que queremos crear</h2><p>Encuentra gente con tus mismas aficiones.</p></div></div><div class="grid"><article class="tile"><div class="emoji">🍅</div><h3>La Liga del Tomate</h3><p>Huertos, variedades y cosechas.</p></article><article class="tile"><div class="emoji">🌵</div><h3>Resucita Plantas</h3><p>Recuperación de plantas difíciles.</p></article><article class="tile"><div class="emoji">🌲</div><h3>Guardianes del Bosque</h3><p>Árboles, biodiversidad y naturaleza.</p></article><article class="tile"><div class="emoji">🚜</div><h3>Manos de la Tierra</h3><p>Vida rural y proyectos.</p></article></div></section>
+<section class="view" id="mi-espacio"><div class="section-head"><div><h2>🌱 Mi espacio</h2><p>Tus datos de esta demo se guardan en este dispositivo.</p></div></div><div class="two"><div class="panel"><h3>Resumen personal</h3><div id="mySummary" class="stats"></div><p class="muted">Todavía no hay cuenta online ni sincronización entre dispositivos.</p><button class="btn light" id="exportData">Exportar mis datos</button></div><div class="panel"><h3>Próximas mejoras</h3><div class="items"><div class="item"><div><strong>Cuenta personal</strong><small>Acceso seguro y sincronización.</small></div><span class="tag">Siguiente fase</span></div><div class="item"><div><strong>Calendario de cuidados</strong><small>Recordatorios de riego, abonado y poda.</small></div><span class="tag">Siguiente fase</span></div><div class="item"><div><strong>Historial con fotografías</strong><small>Seguimiento de la evolución.</small></div><span class="tag">Siguiente fase</span></div></div></div></div></section>
+</main><footer class="footer"><img src="logo-trebolys.svg" alt="TREBOLYS"><p>Conecta · Cultiva · Cuida · Comparte</p><p>Proyecto en desarrollo · Versión inicial instalable</p></footer>
+<script>
+const $=id=>document.getElementById(id);const keys={plants:'trebolys_plants',posts:'trebolys_posts'};const get=k=>JSON.parse(localStorage.getItem(k)||'[]');const put=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+function go(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===id));document.querySelectorAll('[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===id));$('nav').classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});if(id==='mi-espacio')summary()}
+document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.view)));document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));$('menuBtn').onclick=()=>$('nav').classList.toggle('open');
+function renderPlants(){let a=get(keys.plants);$('plantList').innerHTML=a.length?a.map((p,i)=>'<div class="item"><div><strong>'+esc(p.name)+'</strong><small>'+esc(p.issue)+' · '+esc(p.date)+'</small>'+(p.details?'<small>'+esc(p.details)+'</small>':'')+'</div><button class="btn light" data-delplant="'+i+'">Borrar</button></div>').join(''):'<div class="empty">Todavía no tienes consultas guardadas.</div>';document.querySelectorAll('[data-delplant]').forEach(b=>b.onclick=()=>{let x=get(keys.plants);x.splice(+b.dataset.delplant,1);put(keys.plants,x);renderPlants();summary()})}
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+$('savePlant').onclick=()=>{let name=$('plantName').value.trim();if(!name){alert('Escribe el nombre o tipo de planta.');return}let a=get(keys.plants);a.unshift({name,issue:$('plantIssue').value,details:$('plantDetails').value.trim(),date:new Date().toLocaleDateString('es-ES')});put(keys.plants,a);$('plantName').value='';$('plantDetails').value='';$('plantPhoto').value='';renderPlants();summary();alert('Consulta guardada en este dispositivo.')};
+$('planGarden').onclick=()=>{let area=Math.max(1,Number($('area').value)||1),sun=$('sun').value,space=$('space').value,crops=$('crops').value||'cultivos variados';let beds=Math.max(1,Math.floor(area/4));let advice=sun==='alto'?'Puedes incluir cultivos de fruto como tomate y pimiento.':sun==='medio'?'Combina hojas y cultivos que toleren semisombra.':'Prioriza hojas, aromáticas y especies adaptadas a poca luz.';$('gardenResult').textContent='PROPUESTA ORIENTATIVA\nSuperficie: '+area+' m² · '+space+'\nDistribución inicial: '+beds+' zona(s) de cultivo de unos 4 m², dejando pasillos y acceso al riego.\nCultivos: '+crops+'.\nLuz: '+advice+'\nAntes de sembrar, adapta variedades y calendario a tu localidad, suelo y época.'};
+function renderPosts(){let a=get(keys.posts);$('postList').innerHTML=a.length?a.map(p=>'<div class="item"><div><strong>Vecino TREBOLYS</strong><small>'+esc(p.date)+'</small><div>'+esc(p.text)+'</div></div><span class="tag">🍅 '+p.tomatoes+'</span></div>').join(''):'<div class="empty">Todavía no hay publicaciones. ¡Sé el primero!</div>'}
+$('publish').onclick=()=>{let t=$('postText').value.trim();if(!t){alert('Escribe algo antes de publicar.');return}let a=get(keys.posts);a.unshift({text:t,date:new Date().toLocaleDateString('es-ES'),tomatoes:0});put(keys.posts,a);$('postText').value='';renderPosts()};
+function summary(){let p=get(keys.plants),s=get(keys.posts);$('mySummary').innerHTML='<div class="stat"><strong>'+p.length+'</strong><span>Consultas</span></div><div class="stat"><strong>'+s.length+'</strong><span>Publicaciones</span></div><div class="stat"><strong>Local</strong><span>Almacenamiento</span></div>'}
+$('exportData').onclick=()=>{let data={plants:get(keys.plants),posts:get(keys.posts),exportedAt:new Date().toISOString()};let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='mis-datos-trebolys.json';a.click();URL.revokeObjectURL(a.href)};
+renderPlants();renderPosts();summary();if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+</script></body></html>
